@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "slug": "demo-theme",
+  "version": "1.0.0",
+  "kind": "theme",
+  "author": "Community",
+  "copy": {
+    "en": {
+      "title": "Sprout sky",
+      "summary": "Cool blues with a waving Hi in the corner."
+    },
+    "zh-CN": {
+      "title": "新芽晴空",
+      "summary": "清爽的蓝色搭配角落里招手的小嗨。"
+    }
+  },
+  "tags": [
+    "illustrated"
+  ],
+  "target": {
+    "directory": "package"
+  },
+  "preview": {
+    "file": "package/assets/hi.png",
+    "alt": {
+      "en": "Hi waving",
+      "zh-CN": "小嗨在招手"
+    }
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "slug": "sea-glass",
+  "version": "1.0.0",
+  "kind": "theme",
+  "author": "Community",
+  "copy": {
+    "en": {
+      "title": "Sea glass",
+      "summary": "Soft jade accents for light and dark conversations."
+    },
+    "zh-CN": {
+      "title": "海玻璃",
+      "summary": "用温和的青绿色点亮浅色和深色对话。"
+    }
+  },
+  "tags": [
+    "minimal"
+  ],
+  "target": {
+    "directory": "package"
+  }
+}
