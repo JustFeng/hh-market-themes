@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "demo-theme",
+      "updatedAt": "2026-12-26T16:48:08.000Z",
+      "files": [
+        {
+          "path": "items/demo-theme/market.json",
+          "size": 604,
+          "sha256": "3ccb617423ab01f912d6df3e68af033a64f211819e4ffe5c8f24b09811308557"
+        },
+        {
+          "path": "items/demo-theme/package/assets/hi.png",
+          "size": 42456,
+          "sha256": "52e311718cf296734d63a635863f6c6561542c0a96f3ed3f3ba36e383269b9c9"
+        },
+        {
+          "path": "items/demo-theme/package/theme.json",
+          "size": 782,
+          "sha256": "509a28d523f0bad4677c3383072754de325f5c31ff032970d7760d3573603b7c"
+        }
+      ]
+    },
+    {
+      "slug": "sea-glass",
+      "updatedAt": "2026-12-26T16:48:08.000Z",
+      "files": [
+        {
+          "path": "items/sea-glass/market.json",
+          "size": 446,
+          "sha256": "a1dcea8358fa6f6706901255b91446dda508dfb89ed379a763982ea134539040"
+        },
+        {
+          "path": "items/sea-glass/package/theme.json",
+          "size": 618,
+          "sha256": "b7c5f4161ec8eb983c3cdf642eda98afd85adeb0a97aed68e92385aa9f26bff4"
+        }
+      ]
+    }
+  ]
+}
